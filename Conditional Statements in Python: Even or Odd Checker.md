@@ -21,7 +21,9 @@ else:
     print("ODD")
 ~~~
 ## Output
+~~~
 Enter a number: 7
 ODD
+~~~
 ## Result
 The program checks whether the entered integer is even or odd using an if...else statement.
